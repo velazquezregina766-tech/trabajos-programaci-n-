@@ -1,0 +1,24 @@
+#velazquez regina 
+#variables No-Nmumericas 
+
+
+ nombre=imput("ingresa tu nombre")
+ print(nombre)
+ 
+ imput("¿cuantas pizzas quieres")
+ imput(cantidad de pizzas)
+ 
+ input(precio total de las pizzas)
+ imput(estan pagadas las pizzas)
+ 
+ if pago total=350
+ 
+  imput("Ingresa la direccion de envio")
+  imput("pedido enviado)")
+   
+float("precio por pizza)")
+print("Muestra el pago total de las pizzas)")
+    
+  
+  
+ 

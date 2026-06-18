@@ -1,0 +1,8 @@
+1 #calificaciones 
+#velazquez regina 
+
+calificaciones = [5, 10, 6, 9, 8]
+
+Total =sum (Calificaciones)
+promedio = sum(Calificaciones) / iem(calificaciones)
+print("promedio:"promedio)
